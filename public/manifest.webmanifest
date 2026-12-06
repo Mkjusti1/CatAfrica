@@ -1,0 +1,12 @@
+{
+  "name": "CatAfrica",
+  "short_name": "CatAfrica",
+  "description": "Daily Mass, the Rosary, devotions, African Catholic music and sacred art.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F1F3EE",
+  "theme_color": "#14513A",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
